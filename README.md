@@ -103,7 +103,7 @@ Dockerデーモン、共有ストレージ、利用可能なメモリ・空き�
   ある場合は、installerの実行前にDockerをインストールしてください。
 - Full API／Light APIでは、HTTPまたはHTTPSを選択できます。HTTPSを利用する
   場合は、Nodeに向けた公開ドメインとDNS設定が必要です。
-- 2026年8月21日時点で、mainnet Peer snapshotのtar.gzは約91GB以上あります。
+- 2026年9月19日時点で、mainnet Peer snapshotのtar.gzは約98GB以上あります。
   ダウンロードしたtar.gzと展開後のdataを同時に保持するため、Node用として
   256GB以上のストレージを推奨します。snapshot容量は今後増える可能性が
   あるため、実行前に十分な空き容量を確認してください。
